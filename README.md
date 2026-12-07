@@ -157,7 +157,7 @@ Bu proje **MIT License** altında lisanslanmıştır. Detaylar için [LICENSE](L
 
 ## 📞 İletişim & Destek
 
-- 🌐 **Website:** [celten.fun](https://celten.fun/index.php)
+- 🌐 **Website:** [celten.site](https://celten.site/index.php)
 - 📧 **Email:** enescelten@gmail.com
 
 ---
@@ -189,7 +189,7 @@ Projemizi beğendiyseniz, diğer projelerimize de göz atabilirsiniz:
 
 ### 🎮 Oynamaya Hazır mısın?
 
-**[Hemen Başla](https://celten.fun/index.php)**
+**[Hemen Başla](https://celten.site/index.php)**
 
 ---
 
